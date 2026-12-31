@@ -73,17 +73,17 @@ type FaqItem = {
 
 const rooms: Room[] = [
   { title: 'Cubicle Room', description: 'A thoughtfully arranged room with practical storage, warm details and a comfortable place to settle into your daily rhythm.', photos: [`${ROOM_IMAGE_BASE_URL}/cubicle-room-1.jpg`, `${ROOM_IMAGE_BASE_URL}/cubicle-room-2.jpg`], alt: 'Cubicle room with a bed, storage and warm interior details' },
-  { title: 'Biseater Room with AC', description: 'A bright two-person room with clean lines, comfortable beds and a cool, welcoming atmosphere.', photos: [`${ROOM_IMAGE_BASE_URL}/biseater-ac-.jpg`], alt: 'Biseater room with air conditioning and two beds' },
-  { title: 'Biseater Room with Washroom', description: 'A comfortable two-person room with an adjoining washroom and the calm, cared-for feel of Royal Living.', photos: [`${ROOM_IMAGE_BASE_URL}/biseater-with-washroom-.jpg`], alt: 'Biseater room with an adjoining washroom' },
-  { title: 'Triseater Room with AC', description: 'A spacious three-person room with generous floor space, natural light and considered shared living.', photos: [`${ROOM_IMAGE_BASE_URL}/triseater-ac-.jpg`], alt: 'Triseater room with air conditioning and three beds' },
+  { title: 'Biseater Room with AC', description: 'A bright two-person room with clean lines, comfortable beds and a cool, welcoming atmosphere.', photos: [`${ROOM_IMAGE_BASE_URL}/biseater-ac.jpg`], alt: 'Biseater room with air conditioning and two beds' },
+  { title: 'Biseater Room with Washroom', description: 'A comfortable two-person room with an adjoining washroom and the calm, cared-for feel of Royal Living.', photos: [`${ROOM_IMAGE_BASE_URL}/biseater-with-washroom.jpg`], alt: 'Biseater room with an adjoining washroom' },
+  { title: 'Triseater Room with AC', description: 'A spacious three-person room with generous floor space, natural light and considered shared living.', photos: [`${ROOM_IMAGE_BASE_URL}/triseater-ac.jpg`], alt: 'Triseater room with air conditioning and three beds' },
 ];
 
 const galleryImages: GalleryImage[] = [
   { src: `${ROOM_IMAGE_BASE_URL}/cubicle-room-1.jpg`, alt: 'Cubicle room with a bed, storage and warm interior details', title: 'Cubicle Room' },
   { src: `${ROOM_IMAGE_BASE_URL}/cubicle-room-2.jpg`, alt: 'Cubicle room with a bed, storage and warm interior details', title: 'Cubicle Room' },
-  { src: `${ROOM_IMAGE_BASE_URL}/biseater-ac-.jpg`, alt: 'Biseater room with air conditioning and two beds', title: 'Biseater Room with AC' },
-  { src: `${ROOM_IMAGE_BASE_URL}/biseater-with-washroom-.jpg`, alt: 'Biseater room with an adjoining washroom', title: 'Biseater Room with Washroom' },
-  { src: `${ROOM_IMAGE_BASE_URL}/triseater-ac-.jpg`, alt: 'Triseater room with air conditioning and three beds', title: 'Triseater Room with AC' },
+  { src: `${ROOM_IMAGE_BASE_URL}/biseater-ac.jpg`, alt: 'Biseater room with air conditioning and two beds', title: 'Biseater Room with AC' },
+  { src: `${ROOM_IMAGE_BASE_URL}/biseater-with-washroom.jpg`, alt: 'Biseater room with an adjoining washroom', title: 'Biseater Room with Washroom' },
+  { src: `${ROOM_IMAGE_BASE_URL}/triseater-ac.jpg`, alt: 'Triseater room with air conditioning and three beds', title: 'Triseater Room with AC' },
 ];
 
 const interiorImages: InteriorImage[] = [
